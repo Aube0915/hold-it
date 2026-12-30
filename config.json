@@ -1,0 +1,18 @@
+{
+  "fill_time_minutes": 240,
+  "thresholds": {
+    "low": 25,
+    "medium": 50,
+    "high": 70,
+    "critical": 85,
+    "incontinence": 95
+  },
+  "cooldown_minutes": {
+    "low": 20,
+    "medium": 10,
+    "high": 5,
+    "critical": 0
+  },
+  "incontinence_chance_per_check": 0.05,
+  "fill_rate_variance": 0.15
+}
