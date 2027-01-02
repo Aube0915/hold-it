@@ -1,5 +1,5 @@
 {
-  "fill_time_minutes": 240,
+  "fill_time_minutes": 340,
   "thresholds": {
     "low": 25,
     "medium": 50,
@@ -14,5 +14,5 @@
     "critical": 0
   },
   "incontinence_chance_per_check": 0.05,
-  "fill_rate_variance": 0.15
+  "fill_rate_variance": 0.10
 }
